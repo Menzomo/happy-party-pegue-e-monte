@@ -1,0 +1,14 @@
+:root {
+  --cor-fundo: #f6f0eb;
+  --cor-superficie: rgba(255, 255, 255, 0.96);
+  --cor-superficie-escura: #fff;
+  --cor-texto: #332726;
+  --cor-texto-suave: #7b665d;
+  --cor-acento: #ff9aa2;
+  --cor-acento-escuro: #e76f67;
+  --cor-acento-claro: #ffd3c6;
+  --raio: 2rem;
+  --sombra: 0 28px 80px rgba(117, 80, 69, 0.18);
+  --largura-maxima: 1180px;
+  
+}
